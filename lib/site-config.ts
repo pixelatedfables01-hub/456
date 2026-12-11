@@ -1,6 +1,6 @@
 export const SITE_CONFIG = {
   brandName: '456movies',
-  mainDomainUrl: 'https://456movie.online',
+  mainDomainUrl: 'https://moviezen.me',
   canonicalUrl: 'https://456movie.online',
   copyrightYear: 2026,
   tagline: 'Discover your next great story.',
