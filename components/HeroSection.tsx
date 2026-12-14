@@ -54,16 +54,16 @@ export default function HeroSection() {
           </div>
 
           <p className="mt-5 sm:mt-6 max-w-2xl text-[15px] sm:text-lg leading-relaxed text-slate-300">
-            Find good movies to watch at home, the best recent movies to watch
-            now, top movie series to watch, and where to watch movies across
-            authorized platforms in 2026—with movies HD playback guides and smart
-            watchlist tools in one gateway.
+            Find good movies to watch at home in the UK, the best recent movies
+            to watch now, top movie series to watch, and where to watch movies
+            across authorised UK platforms in 2026—with movies HD playback guides
+            and smart watchlist tools in one gateway.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm text-slate-400">
-            <span>2026 Cinema Discovery Guide</span>
+            <span>2026 UK Cinema Discovery Guide</span>
             <span aria-hidden="true">·</span>
-            <span>Verified Metadata &amp; Regional Context</span>
+            <span>Verified Metadata &amp; UK Availability Context</span>
             <span aria-hidden="true">·</span>
             <span>HD &amp; 4K Playback Standards</span>
           </div>

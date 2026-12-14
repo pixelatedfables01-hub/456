@@ -4,7 +4,7 @@ import {getWatchProviders} from '@/lib/tmdb';
 export async function GET(req: NextRequest) {
   const typeParam = req.nextUrl.searchParams.get('type');
   const idParam = req.nextUrl.searchParams.get('id');
-  const countryParam = (req.nextUrl.searchParams.get('country') ?? 'US')
+  const countryParam = (req.nextUrl.searchParams.get('country') ?? 'GB')
     .trim()
     .toUpperCase();
 
