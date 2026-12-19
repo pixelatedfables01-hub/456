@@ -165,7 +165,7 @@ async function tmdbFetch<T>(
   const isBearerToken = apiKey.length > 40 || apiKey.includes('.');
   const search = new URLSearchParams({
     ...(isBearerToken ? {} : {api_key: apiKey}),
-    language: 'en-GB',
+    language: 'en-US',
     ...params,
   });
 
@@ -268,22 +268,21 @@ export async function getNew2026Releases(limit = 6): Promise<TmdbTitle[]> {
     'movie',
     {
       primary_release_year: '2026',
-      region: 'GB',
       sort_by: 'popularity.desc',
       'vote_count.gte': '20',
     },
     limit
   );
   if (releases.length > 0) return releases;
-  return fetchAndEnrichList('/movie/now_playing', 'movie', {region: 'GB'}, limit);
+  return fetchAndEnrichList('/movie/now_playing', 'movie', {}, limit);
 }
 
 export async function getPopularTvSeries(limit = 6): Promise<TmdbTitle[]> {
-  return fetchAndEnrichList('/tv/popular', 'tv', {watch_region: 'GB'}, limit);
+  return fetchAndEnrichList('/tv/popular', 'tv', {}, limit);
 }
 
 export async function getTopRatedMovies(limit = 7): Promise<TmdbTitle[]> {
-  return fetchAndEnrichList('/movie/top_rated', 'movie', {region: 'GB'}, limit);
+  return fetchAndEnrichList('/movie/top_rated', 'movie', {}, limit);
 }
 
 export async function searchTmdbTitles(
@@ -298,7 +297,6 @@ export async function searchTmdbTitles(
     {
       query: cleaned,
       include_adult: 'false',
-      region: 'GB',
       page: '1',
     },
     1800
@@ -347,9 +345,9 @@ function mapProviders(list?: RawProviderEntry[]): WatchProviderItem[] {
 export async function getWatchProviders(
   mediaType: 'movie' | 'tv',
   id: number,
-  countryCode = 'GB'
+  countryCode = 'US'
 ): Promise<RegionalWatchAvailability> {
-  const safeCountry = /^[A-Z]{2}$/.test(countryCode) ? countryCode : 'GB';
+  const safeCountry = /^[A-Z]{2}$/.test(countryCode) ? countryCode : 'US';
   const data = await tmdbFetch<{results?: Record<string, RawCountryProviders>}>(
     `/${mediaType}/${id}/watch/providers`,
     {},

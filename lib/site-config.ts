@@ -106,11 +106,7 @@ export const SEARCHABLE_SECTIONS: SearchableSection[] = [
       'tmdb',
       'where to watch movies',
       'where can i watch movie',
-      'uk',
-      'bbc iplayer',
-      'itvx',
-      'channel 4',
-      'now tv',
+      'hulu movies to watch',
       'free movies to watch online',
       'bollywood',
     ],
@@ -172,13 +168,13 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-hd-free',
     question: 'Is Every Movie Available in HD for Free?',
     answer:
-      'Not every title is available as free movies to watch online or in 4K movies HD across the UK. Whether a film streams free on authorised UK broadcaster apps such as BBC iPlayer, ITVX, or Channel 4, sits inside subscription libraries like Netflix, Prime Video, or NOW, or requires a digital rental depends on the UK rights holder.',
+      'Not every title is available as free movies to watch online or in 4K movies HD across all territories. Whether a film streams free with ads on authorized platforms, sits inside subscription libraries like Hulu, or requires a digital rental depends on the regional rights holder.',
   },
   {
     id: 'faq-country-availability',
     question: 'Why Does Streaming Availability Vary by Country?',
     answer:
-      'Film and television distribution rights are negotiated territory by territory. Answering "where can I watch a movie" depends on your country, because a title may stream on one subscription or catch-up service in the United Kingdom, an ad-supported Bollywood or international portal elsewhere, or strictly as a digital rental in another region.',
+      'Film and television distribution rights are negotiated territory by territory. Answering "where can I watch a movie" depends on your country, because a title may stream on one subscription service in North America, an ad-supported Bollywood or international portal elsewhere, or strictly as a digital rental in another region.',
   },
 ];
 

@@ -2,8 +2,8 @@ import type {Metadata, Viewport} from 'next';
 import {FAQ_ITEMS, SITE_CONFIG} from '@/lib/site-config';
 import './globals.css';
 
-const pageTitle = `${SITE_CONFIG.brandName} - Watch Movies & TV Shows Online UK`;
-const pageDescription = `Find good movies to watch at home in the UK, best recent movies to watch now, movie series, Bollywood picks, and where to watch movies in HD on BBC iPlayer, ITVX, Netflix, and more with ${SITE_CONFIG.brandName}.`;
+const pageTitle = `${SITE_CONFIG.brandName} - Watch Movies & TV Shows Online Ad-Free`;
+const pageDescription = `Find good movies to watch at home, best recent movies to watch now, movie series, Bollywood picks, and where to watch movies in HD with ${SITE_CONFIG.brandName}.`;
 
 export const viewport: Viewport = {
   themeColor: '#0A0C10',
@@ -40,12 +40,8 @@ export const metadata: Metadata = {
     'movie series to watch',
     'where to watch movies',
     'where can i watch movie',
-    'movies to watch uk',
-    'where to watch movies uk',
-    'free movies to watch online uk',
-    'bbc iplayer movies',
-    'itvx movies',
-    'now tv movies',
+    'free movies to watch online',
+    'hulu movies to watch',
     'bollywood movies to watch',
     'movies hd',
     'movies 2 watch',
@@ -55,10 +51,6 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: SITE_CONFIG.canonicalUrl,
-    languages: {
-      'en-GB': SITE_CONFIG.canonicalUrl,
-      'x-default': SITE_CONFIG.canonicalUrl,
-    },
   },
   openGraph: {
     title: pageTitle,
@@ -66,11 +58,7 @@ export const metadata: Metadata = {
     url: SITE_CONFIG.canonicalUrl,
     siteName: SITE_CONFIG.brandName,
     type: 'website',
-    locale: 'en_GB',
-  },
-  other: {
-    'geo.region': 'GB',
-    'geo.placename': 'United Kingdom',
+    locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
@@ -94,10 +82,6 @@ const structuredData = {
       name: SITE_CONFIG.brandName,
       url: baseUrl,
       logo: `${baseUrl}/logo.png`,
-      areaServed: {
-        '@type': 'Country',
-        name: 'United Kingdom',
-      },
       sameAs: [baseUrl],
     },
     {
@@ -106,7 +90,7 @@ const structuredData = {
       name: SITE_CONFIG.brandName,
       url: baseUrl,
       description: pageDescription,
-      inLanguage: 'en-GB',
+      inLanguage: 'en-US',
       publisher: {
         '@id': `${baseUrl}/#organization`,
       },
@@ -114,14 +98,14 @@ const structuredData = {
     {
       '@type': 'Article',
       '@id': `${baseUrl}/#guide`,
-      headline: `${SITE_CONFIG.brandName} - Watch Movies & TV Shows Online in the UK: 2026 Editorial Discovery Guide`,
+      headline: `${SITE_CONFIG.brandName} - Watch Movies & TV Shows Online: 2026 Editorial Discovery Guide`,
       description:
-        'A calmer, smarter way to pick good movies to watch at home in the UK in 2026, covering trending catalogues, genre discovery, UK streaming availability, HD and 4K quality standards, and smart watchlist planning.',
+        'A calmer, smarter way to pick good movies to watch at home in 2026, covering trending catalogs, genre discovery, regional streaming availability, HD and 4K quality standards, and smart watchlist planning.',
       url: `${baseUrl}/#guide`,
       mainEntityOfPage: `${baseUrl}/`,
       datePublished: '2026-01-15T00:00:00Z',
       dateModified: '2026-12-07T00:00:00Z',
-      inLanguage: 'en-GB',
+      inLanguage: 'en-US',
       image: [
         `${baseUrl}/assets/aistudio/image_3d370dc3.png`,
         `${baseUrl}/assets/aistudio/image_42669ea2.png`,
@@ -153,7 +137,7 @@ const extensionGuardScript = `(function(){try{var d=Object.getOwnPropertyDescrip
 
 export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
-    <html lang="en-GB">
+    <html lang="en">
       <head>
         <script dangerouslySetInnerHTML={{__html: extensionGuardScript}} />
         <script

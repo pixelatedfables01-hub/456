@@ -285,7 +285,7 @@ export default function LongFormGuide() {
                   New releases
                 </strong>
                 Stay current with the best recent movies to watch transitioning
-                from UK cinemas to home screens, newly premiered original
+                from theaters to home screens, newly premiered original
                 features, and fresh 2026 digital storefronts.
               </li>
               <li className="rounded-lg border border-white/10 bg-[#131720] p-4 text-sm leading-[1.7] text-slate-300">
@@ -520,19 +520,19 @@ export default function LongFormGuide() {
             </p>
             <p className="text-base leading-[1.8] text-slate-300">
               Reliable entertainment guides rely on structured catalog data,
-              including TMDB metadata and UK watch-provider records, to
+              including TMDB metadata and regional watch-provider records, to
               answer where to watch movies accurately. Depending on your region,
-              a title might appear on UK subscription plans such as Netflix,
-              Prime Video, Disney+, or NOW, stream free on authorised UK
-              broadcaster apps including BBC iPlayer, ITVX, or Channel
-              4—alongside hubs where audiences can watch free Bollywood movies
-              online legally—or appear as a digital rental storefront option.
+              a title might appear among Hulu movies to watch on subscription
+              plans, stream inside authorized ad-supported libraries offering
+              free movies to watch online—including hubs where audiences can
+              watch free Bollywood movies online legally—or appear as a digital
+              rental storefront option.
             </p>
             <p className="text-base leading-[1.8] text-slate-300">
               Keep in mind that licensing agreements expire and renew on
               predictable monthly cycles. A catalog film leaving one service at
-              the end of the quarter often reappears on an authorised
-              ad-supported library or another UK subscription hub weeks later,
+              the end of the quarter often reappears on an authorized
+              ad-supported library or another subscription hub weeks later,
               making an up-to-date metadata gateway indispensable whenever you
               wonder where can I watch a movie without guesswork.
             </p>
@@ -544,8 +544,8 @@ export default function LongFormGuide() {
                   Subscription (SVOD)
                 </p>
                 <p className="mt-1 text-xs leading-relaxed text-slate-400">
-                  Included with UK monthly plans such as Netflix, Prime Video,
-                  Disney+, or NOW.
+                  Included with monthly plans such as Hulu, Netflix, or Prime
+                  Video in supported countries.
                 </p>
               </div>
               <div className="rounded-lg border border-white/10 bg-[#131720] p-4">
@@ -553,8 +553,8 @@ export default function LongFormGuide() {
                   Free / Ad-Supported
                 </p>
                 <p className="mt-1 text-xs leading-relaxed text-slate-400">
-                  Authorised UK broadcaster apps (BBC iPlayer, ITVX, Channel 4)
-                  and ad-supported portals offering free movies to watch online.
+                  Authorized ad-supported portals and broadcaster apps offering
+                  free movies to watch online.
                 </p>
               </div>
               <div className="rounded-lg border border-white/10 bg-[#131720] p-4">

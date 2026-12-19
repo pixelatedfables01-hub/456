@@ -16,8 +16,8 @@ import {
 } from '@/lib/watchlist-store';
 
 const COUNTRY_OPTIONS = [
-  {code: 'GB', label: 'United Kingdom (UK)'},
   {code: 'US', label: 'United States (US)'},
+  {code: 'GB', label: 'United Kingdom (GB)'},
   {code: 'CA', label: 'Canada (CA)'},
   {code: 'AU', label: 'Australia (AU)'},
   {code: 'LK', label: 'Sri Lanka (LK)'},
@@ -72,7 +72,7 @@ export default function TitleAvailabilityModal({
   title,
   onClose,
 }: TitleAvailabilityModalProps) {
-  const [country, setCountry] = useState('GB');
+  const [country, setCountry] = useState('US');
   const [priority, setPriority] = useState<WatchlistPriority>('Watch soon');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
